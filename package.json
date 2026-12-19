@@ -12,7 +12,7 @@
   },
   "dependencies": {
     "@anthropic-ai/sdk": "^0.98.0",
-    "@caistech/ai-client": "^0.1.0",
+    "@caistech/ai-client": "^0.3.1",
     "@caistech/corporate-components": "^0.3.3",
     "@caistech/elevenlabs-convai": "^0.21.2",
     "@caistech/email-compliance": "^0.6.0",
